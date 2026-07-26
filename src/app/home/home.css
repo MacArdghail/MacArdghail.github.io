@@ -279,6 +279,12 @@
   object-fit: cover;
   filter: grayscale(100%);
   opacity: 0.85;
+  transition: filter 0.3s ease, opacity 0.3s ease;
+}
+
+.work-image-link:hover .work-image {
+  filter: grayscale(0%);
+  opacity: 1;
 }
 
 /* Video thumbnail & play indicator */
