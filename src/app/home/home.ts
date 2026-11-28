@@ -19,7 +19,10 @@ export class Home {
   posts = posts;
   pianoPerformances = pianoPerformances;
 
-  selectedProject = signal<Project | null>(null);
+  // The project shown when nothing is hovered: travelmap.ie on load, or whichever project was last clicked.
+  private pinnedProject: Project | null = projects[0] ?? null;
+
+  selectedProject = signal<Project | null>(this.pinnedProject);
   selectedPost = signal<Post | null>(null);
   selectedPiano = signal<PianoPerformance | null>(null);
   pianoVideoPlaying = signal(false);
@@ -33,6 +36,7 @@ export class Home {
     this.selectedPost.set(null);
     this.selectedPiano.set(null);
     this.selectedProject.set(p);
+    this.pinnedProject = p;
     this.isLocked.set(true);
     this.scrollToContent();
   }
@@ -46,7 +50,7 @@ export class Home {
 
   clearHover() {
     if (this.isLocked()) return;
-    this.selectedProject.set(null);
+    this.selectedProject.set(this.pinnedProject);
     this.selectedPost.set(null);
     this.selectedPiano.set(null);
     this.pianoVideoPlaying.set(false);

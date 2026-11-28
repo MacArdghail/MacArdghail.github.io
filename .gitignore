@@ -5,6 +5,8 @@
 /tmp
 /out-tsc
 /bazel-out
+# Build output (the deploy workflow builds fresh, so it's never committed)
+/docs
 
 # Node
 /node_modules

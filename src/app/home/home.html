@@ -45,7 +45,12 @@
             (click)="selectProject(project)"
           >
             <span class="work-item-index">[{{ pad(project.index) }}]</span>
-            <span class="work-item-title">{{ project.title }}</span>
+            <span class="work-item-title">
+              {{ project.title }}
+              @if (project.archived) {
+                <span class="work-item-status">archived</span>
+              }
+            </span>
           </button>
         }
 
@@ -145,9 +150,7 @@
         @if (selectedProject(); as p) {
           <div class="work-detail-header">
             @if (p.link) {
-              <a [href]="p.link" target="_blank" rel="noopener" class="work-detail-title work-detail-title--link">
-                {{ p.title }}
-              </a>
+              <a [href]="p.link" target="_blank" rel="noopener" class="work-detail-title work-detail-title--link">{{ p.title }}</a>
             } @else {
               <h3 class="work-detail-title">{{ p.title }}</h3>
             }
@@ -168,9 +171,7 @@
           </div>
         } @else if (selectedPost(); as p) {
           <div class="work-detail-header">
-            <a [routerLink]="['/blog', p.slug]" class="work-detail-title work-detail-title--link">
-              {{ p.title }}
-            </a>
+            <a [routerLink]="['/blog', p.slug]" class="work-detail-title work-detail-title--link">{{ p.title }}</a>
           </div>
           <p class="work-detail-desc">{{ p.description }}</p>
           <div class="work-detail-tags">
@@ -180,9 +181,7 @@
           </div>
         } @else if (selectedPiano(); as p) {
           <div class="work-detail-header">
-            <a [href]="p.youtubeUrl" target="_blank" rel="noopener" class="work-detail-title work-detail-title--link">
-              {{ p.title }}
-            </a>
+            <a [href]="p.youtubeUrl" target="_blank" rel="noopener" class="work-detail-title work-detail-title--link">{{ p.title }}</a>
           </div>
           <p class="work-detail-desc">{{ p.description }}</p>
           <div class="work-detail-tags">

@@ -12,7 +12,7 @@
 }
 
 .hero-name {
-  font-family: 'Signifier', 'Playfair Display', Georgia, serif;
+  font-family: 'Newsreader', 'Playfair Display', Georgia, serif;
   font-size: clamp(2rem, 5vw, 3rem);
   font-weight: 700;
   letter-spacing: -0.02em;
@@ -82,7 +82,7 @@
 
 .hero-definition::before {
   content: counter(def, decimal-leading-zero) ".";
-  font-family: 'Scto Grotesk A', -apple-system, BlinkMacSystemFont, sans-serif; /* same font as the row text */
+  font-family: 'Hanken Grotesk', -apple-system, BlinkMacSystemFont, sans-serif; /* same font as the row text */
   font-size: 0.85rem;
   font-weight: 500;
   color: #888;
@@ -92,7 +92,7 @@
 }
 
 .hero-definition-text {
-  font-family: 'Scto Grotesk A', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Hanken Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 0.875rem;
   line-height: 1.55;
   color: #1a1a1a;
@@ -100,7 +100,7 @@
 }
 
 .hero-mention {
-  font-family: 'Inter', 'Scto Grotesk A', sans-serif;
+  font-family: 'Inter', 'Hanken Grotesk', sans-serif;
   font-weight: 600;
   color: #1a1a1a;
   text-decoration: none;
@@ -175,7 +175,7 @@
 }
 
 .work-group-label {
-  font-family: 'Scto Grotesk A', 'Inter', sans-serif;
+  font-family: 'Hanken Grotesk', 'Inter', sans-serif;
   font-size: 0.65rem;
   font-weight: 600;
   letter-spacing: 0.12em;
@@ -205,6 +205,7 @@
   text-align: left;
   background: none;
   border: none;
+  border-left: 2px solid transparent; /* reserve the active border's space so hovering doesn't shift the text */
   cursor: pointer;
   padding: 0.3rem 0.75rem 0.3rem 0.5rem;
   transition: all 0.2s ease;
@@ -240,7 +241,15 @@
 
 .work-item--active {
   background: rgba(0, 0, 0, 0.05);
-  border-left: 2px solid #1a1a1a;
+  border-left-color: #1a1a1a;
+}
+
+.work-item-status {
+  display: block;
+  font-size: 0.65rem;
+  font-weight: 400;
+  color: #6b6b6b;
+  letter-spacing: 0.02em;
 }
 
 .work-item--active .work-item-title {
@@ -407,7 +416,7 @@
 }
 
 .work-detail-title {
-  font-family: 'Scto Grotesk A', 'Playfair Display', Georgia, serif;
+  font-family: 'Hanken Grotesk', 'Inter', sans-serif; /* sans fallback, so it never drops to a serif */
   font-size: 1.2rem;
   font-weight: 700;
   color: #1a1a1a;
@@ -418,7 +427,8 @@
 .work-detail-title--link {
   text-decoration: underline;
   text-decoration-thickness: 1px;
-  text-underline-offset: 3px;
+  text-underline-offset: 0.2em;
+  text-decoration-skip-ink: auto;
   transition: opacity 0.2s;
   cursor: pointer;
   display: inline;
@@ -426,7 +436,8 @@
 }
 
 .work-detail-title--link::after {
-  content: '\00a0↗';
+  content: '↗';
+  margin-left: 0.3em; /* a margin, not a space, so the underline stops at the last letter */
   font-family: 'Inter', sans-serif;
   font-size: 0.7em;
   font-weight: 600;
@@ -635,7 +646,7 @@
   left: 0;
   right: 0;
   display: flex;
-  padding: 0.35rem 1.5rem 0.25rem;
+  padding: calc(0.35rem + 4px) 1.5rem 0; /* text sits 4px lower, further from the frame line */
   background: transparent;
   z-index: 100;
   pointer-events: none;
@@ -643,7 +654,7 @@
 }
 
 .copyright {
-  font-family: 'Scto Grotesk A', 'Inter', sans-serif;
+  font-family: 'Hanken Grotesk', 'Inter', sans-serif;
   font-size: 0.85rem;
   font-weight: 400;
   color: #6b6b6b;
@@ -682,7 +693,7 @@
 
 @media (max-width: 600px) {
   .links {
-    padding: 0.35rem 1.5rem 0.25rem;
+    padding: calc(0.35rem + 4px) 1.5rem 0; /* text sits 4px lower, further from the frame line */
     flex-wrap: wrap;
   }
   

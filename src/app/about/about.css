@@ -35,7 +35,7 @@
 }
 
 .about-name {
-  font-family: 'Signifier', 'Playfair Display', Georgia, serif;
+  font-family: 'Newsreader', 'Playfair Display', Georgia, serif;
   font-size: clamp(2rem, 4vw, 3rem);
   font-weight: 700;
   letter-spacing: -0.02em;
@@ -84,7 +84,7 @@
 }
 
 .about-body {
-  font-family: 'Signifier', 'Playfair Display', Georgia, serif;
+  font-family: 'Newsreader', 'Playfair Display', Georgia, serif;
   font-size: 1rem;
   line-height: 1.7;
   color: #333;
@@ -168,7 +168,7 @@
   left: 0;
   right: 0;
   display: flex;
-  padding: 0.35rem 1.5rem 0.25rem;
+  padding: calc(0.35rem + 4px) 1.5rem 0; /* text sits 4px lower, further from the frame line */
   background: transparent;
   z-index: 100;
   pointer-events: none;
@@ -176,7 +176,7 @@
 }
 
 .copyright {
-  font-family: 'Scto Grotesk A', 'Inter', sans-serif;
+  font-family: 'Hanken Grotesk', 'Inter', sans-serif;
   font-size: 0.85rem;
   font-weight: 400;
   color: #6b6b6b;
@@ -215,7 +215,7 @@
 
 @media (max-width: 600px) {
   .links {
-    padding: 0.35rem 1.5rem 0.25rem;
+    padding: calc(0.35rem + 4px) 1.5rem 0; /* text sits 4px lower, further from the frame line */
     flex-wrap: wrap;
   }
   

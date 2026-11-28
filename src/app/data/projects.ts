@@ -29,7 +29,7 @@ export const projects: Project[] = [
   {
     slug: 'open-irish-rail',
     index: 2, 
-    title: 'Irish Train Updates [archived]',
+    title: 'Irish Train Updates',
     image: '/open-irish-rail.png',
     description: 'Live Irish Rail service updates without a Twitter/X account, read from their posts through a Nitter RSS feed and served by a FastAPI back end. Archived: the Nitter feeds it relied on went offline, so it no longer gets updates. A lesson in building on an unofficial data source.',
     tags: ['[fastapi]', '[vanilla js]', '[irish rail]'],
