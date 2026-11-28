@@ -3,6 +3,7 @@
   max-width: 780px;
   flex: 1;
   min-height: calc(100vh - 42px);
+  min-height: calc(100dvh - 42px); /* dynamic viewport height so it fits under mobile browser bars */
   display: flex;
   flex-direction: column;
   position: relative;
@@ -11,7 +12,7 @@
 .about-back {
   font-family: 'Inter', sans-serif;
   font-size: 0.8rem;
-  color: #888;
+  color: #6b6b6b;
   text-decoration: none;
   letter-spacing: 0.05em;
   display: inline-block;
@@ -78,7 +79,7 @@
   font-weight: 500;
   letter-spacing: 0.15em;
   text-transform: uppercase;
-  color: #aaa;
+  color: #6b6b6b;
   margin-bottom: 0.75rem;
 }
 
@@ -90,24 +91,12 @@
   max-width: 100%;
 }
 
-.about-age {
-  font-family: 'Courier New', 'Courier', monospace;
-  font-weight: 500;
-  color: #1a1a1a;
-  letter-spacing: -0.02em;
-  display: inline-block;
-  min-width: 6.5em;
-  text-align: left;
-}
-
-
-
 /* Footnotes */
 .about-footnote-ref {
   font-size: 0.7em;
   vertical-align: super;
   line-height: 0;
-  color: #888;
+  color: #6b6b6b;
 }
 
 .about-footnote-ref a {
@@ -146,7 +135,7 @@
 .about-footnote sup {
   font-size: 0.75em;
   margin-right: 0.25rem;
-  color: #888;
+  color: #6b6b6b;
 }
 
 
@@ -154,7 +143,7 @@
 /* Mobile */
 @media (max-width: 760px) {
   .about {
-    padding: 1.5rem 1.5rem 6rem;
+    padding: 1.5rem 1.5rem 2rem;
   }
 
   .about-portrait {
@@ -164,9 +153,9 @@
   }
 
   .about-footnotes {
-    padding-right: 4rem;
+    padding-right: 4rem; /* keeps the text clear of the glasses button */
     padding-bottom: 0.5rem;
-    margin-bottom: -2.5rem;
+    margin-bottom: -1.5rem;
   }
 }
 
@@ -190,7 +179,7 @@
   font-family: 'Scto Grotesk A', 'Inter', sans-serif;
   font-size: 0.85rem;
   font-weight: 400;
-  color: #888;
+  color: #6b6b6b;
   letter-spacing: -0.01em;
   pointer-events: auto;
 }
@@ -201,7 +190,7 @@
 }
 
 .links-item {
-  font-family: 'PP Neue Montreal', 'Inter', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 0.85rem;
   font-weight: 600;
   color: #1a1a1a;
@@ -215,7 +204,7 @@
 .links-item::after {
   content: '\00a0↗';
   font-size: 0.75em;
-  font-weight: 400;
+  font-weight: 600;
   display: inline-block;
   transform: translateY(-0.05em);
 }

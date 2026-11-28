@@ -42,10 +42,12 @@ body {
   font-display: swap;
 }
 
+/* Inter by Rasmus Andersson, SIL Open Font License 1.1 (see /Inter-OFL.txt).
+   Variable font: one file covers every weight from 100 to 900. */
 @font-face {
-  font-family: 'PP Neue Montreal';
-  src: url('/PPNeueMontreal-SemiBold.woff2') format('woff2');
-  font-weight: 600;
+  font-family: 'Inter';
+  src: url('/Inter-Variable.woff2') format('woff2');
+  font-weight: 100 900;
   font-style: normal;
   font-display: swap;
 }

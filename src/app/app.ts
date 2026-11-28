@@ -1,4 +1,4 @@
-import { Component, signal, HostListener } from '@angular/core';
+import { Component, signal, HostListener, afterNextRender } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { CommonModule } from '@angular/common';
 
@@ -37,10 +37,14 @@ export class App {
   ];
   private currentIndex = 0;
 
-  ngOnInit() {
-    this.animate();
-    this.updateTime();
-    this.timeInterval = setInterval(() => this.updateTime(), 1000);
+  constructor() {
+    // Browser-only: requestAnimationFrame and a never-ending interval would
+    // break prerendering at build time, so start them after the first render.
+    afterNextRender(() => {
+      this.animate();
+      this.updateTime();
+      this.timeInterval = setInterval(() => this.updateTime(), 1000);
+    });
   }
 
   private updateTime() {

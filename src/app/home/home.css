@@ -30,7 +30,7 @@
 
 .hero-phonetic {
   font-size: 0.85rem;
-  color: #888;
+  color: #6b6b6b;
   font-style: italic;
 }
 
@@ -82,9 +82,10 @@
 
 .hero-definition::before {
   content: counter(def, decimal-leading-zero) ".";
+  font-family: 'Scto Grotesk A', -apple-system, BlinkMacSystemFont, sans-serif; /* same font as the row text */
   font-size: 0.85rem;
   font-weight: 500;
-  color: #ccc;
+  color: #888;
   grid-row: 1;
   align-self: start;
   line-height: 1.55;
@@ -99,8 +100,8 @@
 }
 
 .hero-mention {
-  font-family: 'PP Neue Montreal', 'Scto Grotesk A', sans-serif;
-  font-weight: 400;
+  font-family: 'Inter', 'Scto Grotesk A', sans-serif;
+  font-weight: 600;
   color: #1a1a1a;
   text-decoration: none;
   transition: opacity 0.2s ease;
@@ -215,7 +216,7 @@
 
 .work-item-index {
   font-size: 0.65rem;
-  color: #bbb;
+  color: #888;
   font-family: 'Inter', sans-serif;
   padding-top: 0.1rem;
   transition: color 0.2s;
@@ -230,7 +231,7 @@
 }
 
 .work-item:hover .work-item-index {
-  color: #888;
+  color: #6b6b6b;
 }
 
 .work-item:hover .work-item-title {
@@ -399,9 +400,10 @@
 
 .work-detail-header {
   display: flex;
+  flex-wrap: wrap; /* links drop below the title when the column is narrow */
   align-items: baseline;
   justify-content: space-between;
-  gap: 1rem;
+  gap: 0.35rem 1rem;
 }
 
 .work-detail-title {
@@ -425,7 +427,7 @@
 
 .work-detail-title--link::after {
   content: '\00a0↗';
-  font-family: 'PP Neue Montreal', 'Inter', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 0.7em;
   font-weight: 600;
   display: inline-block;
@@ -452,14 +454,37 @@
 
 .work-detail-tag {
   font-size: 0.65rem;
-  color: #888;
+  color: #6b6b6b;
   border: 1px solid #ccc;
   padding: 0.1rem 0.4rem;
   font-family: 'Inter', sans-serif;
 }
 
+.work-detail-inline-link {
+  color: #1a1a1a;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+  white-space: nowrap;
+  transition: opacity 0.2s;
+}
+
+.work-detail-inline-link::after {
+  /* same arrow as the title and GitHub links */
+  content: '\00a0↗';
+  font-family: 'Inter', sans-serif;
+  font-size: 0.75em;
+  font-weight: 600;
+  display: inline-block;
+  transform: translateY(-0.1em);
+}
+
+.work-detail-inline-link:hover {
+  opacity: 0.6;
+}
+
 .work-detail-link {
-  font-family: 'PP Neue Montreal', 'Inter', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 0.875rem;
   font-weight: 600;
   color: #1a1a1a;
@@ -474,7 +499,7 @@
 .work-detail-link::after {
   content: '\00a0↗';
   font-size: 0.75em;
-  font-weight: 300;
+  font-weight: 600;
   display: inline-block;
   transform: translateY(-0.05em);
 }
@@ -621,7 +646,7 @@
   font-family: 'Scto Grotesk A', 'Inter', sans-serif;
   font-size: 0.85rem;
   font-weight: 400;
-  color: #888;
+  color: #6b6b6b;
   letter-spacing: -0.01em;
   pointer-events: auto;
 }
@@ -632,7 +657,7 @@
 }
 
 .links-item {
-  font-family: 'PP Neue Montreal', 'Inter', sans-serif;
+  font-family: 'Inter', sans-serif;
   font-size: 0.85rem;
   font-weight: 600;
   color: #1a1a1a;
@@ -646,7 +671,7 @@
 .links-item::after {
   content: '\00a0↗';
   font-size: 0.75em;
-  font-weight: 400;
+  font-weight: 600;
   display: inline-block;
   transform: translateY(-0.05em);
 }
