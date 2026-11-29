@@ -15,3 +15,4 @@ If I make it, I'll reach mid-February with about **330 trackable hours** and thr
 | Day | Date | Hours | Total | What I did |
 |----:|------|------:|------:|------------|
 | 1 | Sat 28 Nov | 2.9 | 2.9 | Comprehensible input 1h 5m, reading 50m, learning 25m, Anki 15m, writing 15m |
+| 2 | Sun 29 Nov | 2.8 | 5.7 | Comprehensible input 1h 18m, reading 1h (Terminé  Hoyos), learning 20m, writing 10m |
