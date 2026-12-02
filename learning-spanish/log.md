@@ -16,3 +16,5 @@ If I make it, I'll reach mid-February with about **330 trackable hours** and thr
 |----:|------|------:|------:|------------|
 | 1 | Sat 28 Nov | 2.9 | 2.9 | Comprehensible input 1h 5m, reading 50m, learning 25m, Anki 15m, writing 15m |
 | 2 | Sun 29 Nov | 2.8 | 5.7 | Comprehensible input 1h 18m, reading 1h (Terminé  Hoyos), learning 20m, writing 10m |
+| 3 | Mon 30 Nov | 2.3 | 8.0 | iTalki conversation 1h, reading 1h, comprehensible input 20m |
+| 4 | Tue 1 Dec | 2.3 | 10.3 | iTalki conversation 45m, comprehensible input 45m, reading 45m |
