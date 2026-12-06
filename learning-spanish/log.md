@@ -16,5 +16,14 @@ If I make it, I'll reach mid-February with about **330 trackable hours** and thr
 |----:|------|------:|------:|------------|
 | 1 | Sat 28 Nov | 2.9 | 2.9 | Comprehensible input 1h 5m, reading 50m, learning 25m, Anki 15m, writing 15m |
 | 2 | Sun 29 Nov | 2.8 | 5.7 | Comprehensible input 1h 18m, reading 1h (Terminé  Hoyos), learning 20m, writing 10m |
-| 3 | Mon 30 Nov | 2.3 | 8.0 | iTalki conversation 1h, reading 1h, comprehensible input 20m |
-| 4 | Tue 1 Dec | 2.3 | 10.3 | iTalki conversation 45m, comprehensible input 45m, reading 45m |
+| 3 | Mon 30 Nov | 2.3 | 8.0 | iTalki conversation 45m, comprehensible input 45m, reading 45m |
+| 4 | Tue 1 Dec | 2.3 | 10.3 | iTalki conversation 1h, reading 1h, comprehensible input 20m |
+| 5 | Wed 2 Dec | 0.3 | 10.6 | Comprehensible input 15m |
+| 6 | Thu 3 Dec | 0.0 | 10.6 | Rest day |
+| 7 | Fri 4 Dec | 1.8 | 12.4 | iTalki conversation 1h, reading 30m, comprehensible input 15m |
+| 8 | Sat 5 Dec | 1.2 | 13.6 | iTalki conversation 50m, reading 20m |
+| 9 | Sun 6 Dec | 3.0 | 16.6 | Reading 1h 30m, iTalki conversation 1h, comprehensible input 30m |
+
+## Notes
+
+**Day 9 (Sun 6 Dec).** Nine days in, this is a lot harder than I expected. I should have assumed weekdays would be too much alongside work. Even so, I think I can keep up an average of 90 minutes or more a day.
